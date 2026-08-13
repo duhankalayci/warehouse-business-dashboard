@@ -1,0 +1,9 @@
+product,category,units_sold,unit_price,unit_cost,quantity_in_stock
+Laptop,Electronics,25,900,650,120
+Phone,Electronics,40,700,450,80
+Tablet,Electronics,30,400,250,45
+Monitor,Electronics,20,300,180,60
+Keyboard,Accessories,80,50,20,200
+Mouse,Accessories,100,25,10,250
+Desk,Furniture,15,250,150,40
+Chair,Furniture,35,120,70,90
