@@ -57,4 +57,4 @@ This project analyzes warehouse and sales data to generate understandable busine
 
 ## Sample Visualization
 
-![Stock Level by Product](Images/stokc_level.png)
+![Stock Level by Product](Images/stock_levels.png)
