@@ -54,3 +54,7 @@ This project analyzes warehouse and sales data to generate understandable busine
 - Create additional business performance metrics.
 - Improve chart design and readability.
 - Build an interactice dashboard.
+
+## Sample Visualization
+
+![Stock Level by Product](Images/stokc_level.png)
